@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fbf13810_f7f507df",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1132643
+      },
+      "writtenOn": "2020-05-14T22:50:21Z",
+      "side": 1,
+      "message": "Thanks for these comments!",
+      "revId": "746d83c5fc2265760b1fa324e50a82fc90be6bf0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad681230_3288b830",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1132643
+      },
+      "writtenOn": "2020-05-14T22:50:21Z",
+      "side": 1,
+      "message": "Oh, I actually meant to set it to zero, in case the caller checks the surface IDs returned. Since we want to consider the function as having succeeded, my understanding is that we\u0027d need /valid/ SurfaceIDs to have been returned (and zero is OK). Does that work?",
+      "range": {
+        "startLine": 279,
+        "startChar": 22,
+        "endLine": 279,
+        "endChar": 40
+      },
+      "revId": "746d83c5fc2265760b1fa324e50a82fc90be6bf0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
