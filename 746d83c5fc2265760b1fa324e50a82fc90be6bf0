@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "af4defc5_c357470c",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-14T23:18:27Z",
+      "side": 1,
+      "message": "👍",
+      "parentUuid": "fbf13810_f7f507df",
+      "revId": "746d83c5fc2265760b1fa324e50a82fc90be6bf0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad681230_3288b830",
         "filename": "fake_drv_video.c",
         "patchSetId": 3
@@ -39,6 +57,30 @@
       "revId": "746d83c5fc2265760b1fa324e50a82fc90be6bf0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5676dd83_b88a8d4e",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-14T23:18:27Z",
+      "side": 1,
+      "message": "Oh I see. Hmm then let\u0027s assign them correlative numbers (giving back\nthe same index 0 to all would also be an error condition).",
+      "parentUuid": "ad681230_3288b830",
+      "range": {
+        "startLine": 279,
+        "startChar": 22,
+        "endLine": 279,
+        "endChar": 40
+      },
+      "revId": "746d83c5fc2265760b1fa324e50a82fc90be6bf0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
