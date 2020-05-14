@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3471c52a_6b753d82",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-14T18:21:13Z",
+      "side": 1,
+      "message": "Hmm you\u0027re probably right, so: I refried this code so that it\u0027s based on a const \nstatic-initialized struct that associates the profile, the entrypoint and the \nattributes (I called it kCapabilities). I also reordered the functions so that \nthey follow an app\u0027s intended interaction order: \n\n1. QueryConfigProfiles \n2. QueryConfigEntrypoints(for each profile returned by 1)\n2. GetConfigAttributes(with the profiles returned by 1 and the entry points returned by 2)\n\nWith that, an app can CreateConfig(), which will return the index in said \nkCapabilities table (to simplify this file), and can also QueryConfigAttributes()(*)\nusing that config index.\n\n(*) wrongly named function since it returns the attributes, profile and entry point, \nbut whatevs.",
+      "parentUuid": "061447bd_9c76d854",
+      "range": {
+        "startLine": 101,
+        "startChar": 9,
+        "endLine": 101,
+        "endChar": 34
+      },
+      "revId": "3d5325f1d0ccc02a2eaa052ee833493ef87fb07b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c446cd26_37b2f1f6",
         "filename": "fake_drv_video.c",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "79e4221f_9ffbd90d",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-14T18:21:13Z",
+      "side": 1,
+      "message": "Can\u0027t hurt, and doesn\u0027t introduce any state (which we\u0027d like to avoid\nin a fake driver), so, Done.",
+      "parentUuid": "c446cd26_37b2f1f6",
+      "range": {
+        "startLine": 133,
+        "startChar": 28,
+        "endLine": 133,
+        "endChar": 39
+      },
+      "revId": "3d5325f1d0ccc02a2eaa052ee833493ef87fb07b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "623057ec_3c028075",
         "filename": "fake_drv_video.c",
         "patchSetId": 1
@@ -62,6 +110,24 @@
       "revId": "3d5325f1d0ccc02a2eaa052ee833493ef87fb07b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e7ef6eb_13d9139b",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-14T18:21:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "623057ec_3c028075",
+      "revId": "3d5325f1d0ccc02a2eaa052ee833493ef87fb07b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
