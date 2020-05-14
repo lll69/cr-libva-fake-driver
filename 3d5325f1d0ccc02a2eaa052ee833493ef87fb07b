@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "061447bd_9c76d854",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1132643
+      },
+      "writtenOn": "2020-05-14T01:14:33Z",
+      "side": 1,
+      "message": "Hm, I may be a little fuzzy on the distinction between GetConfigAttributes and QueryConfigAttributes. Is it correct that GetConfigAttributes returns the config attributes supported by libva for the given profile/entrypoint, and QueryConfigAttributes returns the config attributes with which the given config was created?\n\nIf so, does it make sense to match the two returned attributes lists more closely? It seems strange to me that the fake would return that it supports many attributes that subsequent querying of a created config won\u0027t return, but I may be missing the use cases.",
+      "range": {
+        "startLine": 101,
+        "startChar": 9,
+        "endLine": 101,
+        "endChar": 34
+      },
+      "revId": "3d5325f1d0ccc02a2eaa052ee833493ef87fb07b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c446cd26_37b2f1f6",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1132643
+      },
+      "writtenOn": "2020-05-14T01:14:33Z",
+      "side": 1,
+      "message": "Is it worth memset\u0027ing |surfaces| to avoid there potentially being VA_INVALID_SURFACE in the array? Callers probably generally only check that the VAStatus is SUCCESS (and it\u0027s not exactly likely that the array would happen to contain VA_INVALID_SURFACE), but it seems that there are some places in the codebase that explicitly check equality against VA_INVALID_SURFACE.",
+      "range": {
+        "startLine": 133,
+        "startChar": 28,
+        "endLine": 133,
+        "endChar": 39
+      },
+      "revId": "3d5325f1d0ccc02a2eaa052ee833493ef87fb07b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "623057ec_3c028075",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1132643
+      },
+      "writtenOn": "2020-05-14T01:14:33Z",
+      "side": 1,
+      "message": "delete?",
+      "revId": "3d5325f1d0ccc02a2eaa052ee833493ef87fb07b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
