@@ -81,6 +81,30 @@
       "revId": "746d83c5fc2265760b1fa324e50a82fc90be6bf0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5a0efdc5_2f058c2d",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1132643
+      },
+      "writtenOn": "2020-05-14T23:41:23Z",
+      "side": 1,
+      "message": "Ah OK, sounds good, thanks!",
+      "parentUuid": "5676dd83_b88a8d4e",
+      "range": {
+        "startLine": 279,
+        "startChar": 22,
+        "endLine": 279,
+        "endChar": 40
+      },
+      "revId": "746d83c5fc2265760b1fa324e50a82fc90be6bf0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
