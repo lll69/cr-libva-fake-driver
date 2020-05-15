@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "0203c472_7f98e971",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T21:11:32Z",
+      "side": 1,
+      "message": "Sorry, for some reason I had thought that |num_profiles| would be both an input and output similar to vaQuerySurfaceAttributes(): that maybe *|num_profiles| would be set to the capacity of |profile_list| initially and then it would get updated to the actual number of profiles, but I\u0027m wrong. Ignore.",
+      "parentUuid": "5fd0516d_3c1bcadc",
+      "range": {
+        "startLine": 147,
+        "startChar": 38,
+        "endLine": 147,
+        "endChar": 50
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "94ef3a0f_959c58ae",
         "filename": "fake_drv_video.c",
         "patchSetId": 5
