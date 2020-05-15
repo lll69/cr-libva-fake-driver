@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "779447a3_6be778c3",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a18e161_0ff0fa65",
+      "range": {
+        "startLine": 66,
+        "startChar": 38,
+        "endLine": 66,
+        "endChar": 45
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f953b606_84be23bd",
         "filename": "fake_drv_video.c",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5fd0516d_3c1bcadc",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "|num_profiles| is an out parameter, so it could be set to anything;\nthe only thing to verify would be that |profile_list| has enough \ncapacity to hold the output, but that we can\u0027t verify in sad old C90.\nNote that vaMaxNumProfiles() actually returns that constant:\nhttps://github.com/intel/libva/blob/HEAD/va/va.c#L827",
+      "parentUuid": "f953b606_84be23bd",
+      "range": {
+        "startLine": 147,
+        "startChar": 38,
+        "endLine": 147,
+        "endChar": 50
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "f4c84aa7_22e69eca",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Same argument here, |num_entrypoints| is an out parameter.",
+      "parentUuid": "94ef3a0f_959c58ae",
+      "range": {
+        "startLine": 174,
+        "startChar": 41,
+        "endLine": 174,
+        "endChar": 56
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "380d755d_07798d36",
         "filename": "fake_drv_video.c",
         "patchSetId": 5
@@ -91,6 +163,30 @@
       "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "330b9298_37c47a7d",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "You\u0027re right. I also added a bool |profile_found| to keep track of if we have\nfound the input |profile| so we can return VA_STATUS_ERROR_UNSUPPORTED_ENTRYPOINT\nor VA_STATUS_ERROR_UNSUPPORTED_PROFILE accordingly.",
+      "parentUuid": "380d755d_07798d36",
+      "range": {
+        "startLine": 220,
+        "startChar": 2,
+        "endLine": 220,
+        "endChar": 27
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "a0c0336a_e11ed953",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fde6870_87691204",
+      "range": {
+        "startLine": 236,
+        "startChar": 22,
+        "endLine": 236,
+        "endChar": 24
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "46c33373_341ded27",
         "filename": "fake_drv_video.c",
         "patchSetId": 5
@@ -137,6 +257,30 @@
       "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "359c26e8_b012f034",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Agree. Added a todo pointing to the 3 possible return values IIUC:\n  VA_STATUS_ERROR_UNSUPPORTED_PROFILE\n  VA_STATUS_ERROR_UNSUPPORTED_ENTRYPOINT\n  VA_STATUS_ERROR_ATTR_NOT_SUPPORTED",
+      "parentUuid": "46c33373_341ded27",
+      "range": {
+        "startLine": 243,
+        "startChar": 9,
+        "endLine": 243,
+        "endChar": 42
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "19b012e6_011d07eb",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Same as before, |num_attribs| is sadly an out parameter, so it could\nbe initialized to anything. I copy-pasted the original comments for\nmore clarity.",
+      "parentUuid": "21c55c0d_93326fe2",
+      "range": {
+        "startLine": 253,
+        "startChar": 40,
+        "endLine": 253,
+        "endChar": 51
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0f4ce9e9_ab10331b",
         "filename": "fake_drv_video.c",
         "patchSetId": 5
@@ -183,6 +351,30 @@
       "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "88f8a8e7_68ddb5b1",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Same as before..? |num_attribs| is not meant to be set to anything\non the second call to this function: it\u0027s purely an output parameter\nand there\u0027s no conditions on it, although in Chrome it\u0027d be 32 again:\nhttps://source.chromium.org/chromium/chromium/src/+/master:media/gpu/vaapi/vaapi_wrapper.cc;l\u003d884?q\u003dVASupportedProfiles::FillProfileInfo_Locked%20num_attribs\u0026sq\u003d\n\nSorry, my bad, re-reading the documentation:\n * The \\c attrib_list array is allocated by the user and \\c\n * num_attribs shall be initialized to the number of allocated\n * elements in that array. Upon successful return, the actual number\n * of attributes will be overwritten into \\c num_attribs. Otherwise,\n * \\c VA_STATUS_ERROR_MAX_NUM_EXCEEDED is returned and \\c num_attribs\n * is adjusted to the number of elements that would be returned if\n * enough space was available.\n\nit seems like |num_attribs| has to be set on the second call. fixed.",
+      "parentUuid": "0f4ce9e9_ab10331b",
+      "range": {
+        "startLine": 514,
+        "startChar": 50,
+        "endLine": 514,
+        "endChar": 61
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "89675b8d_a72f4a70",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Done- I\u0027ll check that all .type are 0 (VASurfaceAttribNone) including a bit of\nan explanation of this being a Chrome-ism.",
+      "parentUuid": "1a85bd1b_b027d969",
+      "range": {
+        "startLine": 523,
+        "startChar": 20,
+        "endLine": 523,
+        "endChar": 46
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "81046c87_d0ce1041",
         "filename": "fake_drv_video.c",
         "patchSetId": 5
@@ -232,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "e209c50d_a3798fc3",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Let\u0027s say 1K each? 1K*1K*4bpp\u003d4MB which for a malloc should be easy.",
+      "parentUuid": "81046c87_d0ce1041",
+      "range": {
+        "startLine": 538,
+        "startChar": 29,
+        "endLine": 538,
+        "endChar": 38
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc413bb3_0b5b2fab",
         "filename": "fake_drv_video.c",
         "patchSetId": 5
@@ -252,6 +492,30 @@
       "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46046502_5127bd88",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1113991
+      },
+      "writtenOn": "2020-05-15T15:05:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc413bb3_0b5b2fab",
+      "range": {
+        "startLine": 628,
+        "startChar": 11,
+        "endLine": 628,
+        "endChar": 18
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
