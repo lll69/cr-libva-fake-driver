@@ -1,0 +1,257 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0a18e161_0ff0fa65",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "nit: encoding",
+      "range": {
+        "startLine": 66,
+        "startChar": 38,
+        "endLine": 66,
+        "endChar": 45
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f953b606_84be23bd",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "nit: Check *num_profiles \u003d\u003d |MAX_PROFILES|? This would help us catch a Chrome that incorrectly queries the driver.",
+      "range": {
+        "startLine": 147,
+        "startChar": 38,
+        "endLine": 147,
+        "endChar": 50
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94ef3a0f_959c58ae",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "nit: Similarly here but for MAX_ENTRYPOINTS.",
+      "range": {
+        "startLine": 174,
+        "startChar": 41,
+        "endLine": 174,
+        "endChar": 56
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "380d755d_07798d36",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "Should this be at the end of the outer for loop? Then, here there should be an error: either VA_STATUS_ERROR_UNSUPPORTED_PROFILE or VA_STATUS_ERROR_UNSUPPORTED_ENTRYPOINT.",
+      "range": {
+        "startLine": 220,
+        "startChar": 2,
+        "endLine": 220,
+        "endChar": 27
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fde6870_87691204",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "nit: s/by/by /.",
+      "range": {
+        "startLine": 236,
+        "startChar": 22,
+        "endLine": 236,
+        "endChar": 24
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46c33373_341ded27",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "This is probably ok for now, but either VA_STATUS_ERROR_UNSUPPORTED_PROFILE or VA_STATUS_ERROR_UNSUPPORTED_ENTRYPOINT depending on the situation would make more sense.",
+      "range": {
+        "startLine": 243,
+        "startChar": 9,
+        "endLine": 243,
+        "endChar": 42
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21c55c0d_93326fe2",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "Check *num_attribs \u003d\u003d |MAX_CONFIG_ATTRIBUTES|? This would help us catch a Chrome that incorrectly queries the driver.",
+      "range": {
+        "startLine": 253,
+        "startChar": 40,
+        "endLine": 253,
+        "endChar": 51
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f4ce9e9_ab10331b",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "If |attribs| is not null, we should assert or check that *|num_attribs| is 32. This will catch the error condition where Chrome doesn\u0027t query the driver correctly.",
+      "range": {
+        "startLine": 514,
+        "startChar": 50,
+        "endLine": 514,
+        "endChar": 61
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a85bd1b_b027d969",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "libva allows for attributes of this type to be set to something as input to vaQuerySurfaceAttributes():\n\n     * The value is meaningful as input to vaQuerySurfaceAttributes().\n     * If zero, the driver returns the optimal pixel format for the\n     * specified config. Otherwise, if non-zero, the value represents\n     * a pixel format (FOURCC) that is kept as is on output, if the\n     * driver supports it. Otherwise, the driver sets the value to\n     * zero and drops the \\c VA_SURFACE_ATTRIB_SETTABLE flag.\n     */\n\nWe don\u0027t use this in Chrome, so maybe assert or check that all attributes passed in are initially of type VASurfaceAttribNone. In case we ever use this capability in Chromium, this assertion would alert us that we don\u0027t have it implemented in the fake driver.",
+      "range": {
+        "startLine": 523,
+        "startChar": 20,
+        "endLine": 523,
+        "endChar": 46
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81046c87_d0ce1041",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "This and the height are quite large. There\u0027s a test (VaapiJpegDecoderTest.DecodeSucceedsForSupportedSizes) that uses this. If I follow correctly, va_fool.c will end up doing a malloc of max width and max height. I don\u0027t know if that test is hooked up yet for the Chrome CQ, but unless you need large dimensions, I would keep these small.",
+      "range": {
+        "startLine": 538,
+        "startChar": 29,
+        "endLine": 538,
+        "endChar": 38
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc413bb3_0b5b2fab",
+        "filename": "fake_drv_video.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2020-05-15T00:26:23Z",
+      "side": 1,
+      "message": "s/advance/advanced/.",
+      "range": {
+        "startLine": 628,
+        "startChar": 11,
+        "endLine": 628,
+        "endChar": 18
+      },
+      "revId": "9a35cfbe2099e46561e594bd3cdf992d9135c7f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
