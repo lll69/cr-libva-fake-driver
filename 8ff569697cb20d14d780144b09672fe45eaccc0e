@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0664550f_b071163e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1532377
+      },
+      "writtenOn": "2022-12-11T18:35:32Z",
+      "side": 1,
+      "message": "This code also seems to have been removed automatically somehow. Not sure what removed it, but it\u0027s not longer in the CrOS code base, so I\u0027m going to mark this abandoned.\n\nLink to a codesearch in ChromiumOS showing that it doesn\u0027t exist:\nhttps://source.chromium.org/search?q\u003dlibva-fake-driver\u0026ss\u003dchromiumos%2Fchromiumos%2Fcodesearch",
+      "revId": "8ff569697cb20d14d780144b09672fe45eaccc0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
