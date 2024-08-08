@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eadb08b7_b3161702",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-08-08T21:47:13Z",
+      "side": 1,
+      "message": "This repo is not in the ChromiumOS manifest yet, so I don\u0027t think the CQ will pick it up (and to add it to the manifest, it looks like a DIR_METADATA is needed). Thus chumping.",
+      "revId": "b6083622db1a3d99fdb1ab5e500371c25627f38c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
