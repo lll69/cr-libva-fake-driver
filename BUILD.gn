@@ -1,0 +1,36 @@
+# Copyright 2022 The Chromium OS Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+group("all") {
+  deps = [ ":fake_drv_video" ]
+}
+
+pkg_config("libgbm") {
+  pkg_deps = [ "gbm" ]
+}
+
+shared_library("fake_drv_video") {
+  sources = [ "src/fake_drv_video.cc" ]
+
+  deps = [
+    ":fake_libva_driver_internals",
+  ]
+  public_configs = [ ":libgbm" ]
+}
+
+source_set("fake_libva_driver_internals") {
+  visibility = [ ":fake_drv_video" ]
+  sources = [
+    "src/context_delegate.h",
+    "src/base/logging.h",
+    "src/fake_buffer.cc",
+    "src/fake_buffer.h",
+    "src/fake_config.cc",
+    "src/fake_config.h",
+    "src/fake_context.cc",
+    "src/fake_context.h",
+    "src/no_op_context_delegate.cc",
+    "src/no_op_context_delegate.h",
+  ]
+}
