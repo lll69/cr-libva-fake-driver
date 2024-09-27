@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16538871_40cb7419",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-09-27T15:31:36Z",
+      "side": 1,
+      "message": "PTAL. I directly copied everything over in patch set 1 which may make it easier to review against since a lot of code stayed the same",
+      "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
