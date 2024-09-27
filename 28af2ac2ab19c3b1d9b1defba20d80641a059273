@@ -16,6 +16,23 @@
       "message": "PTAL. I directly copied everything over in patch set 1 which may make it easier to review against since a lot of code stayed the same",
       "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ace32c2b_4d71f06e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3487009
+      },
+      "writtenOn": "2024-09-27T15:42:13Z",
+      "side": 1,
+      "message": "Automatically set CQ+1 by AutoRunner. See go/chromeos-cqw:auto-runner-doc for details. \nReport Bugs/Feedback: go/cros-auto-runner-bug. \n",
+      "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
