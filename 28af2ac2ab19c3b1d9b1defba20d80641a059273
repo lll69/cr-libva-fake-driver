@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "e95f825d_670cfbd3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-08T05:54:17Z",
+      "side": 1,
+      "message": "Maybe it\u0027s a good idea to add a `.clang-format` in this CL with the following contents and use that for formatting since we\u0027re familiar with that style (and by doing so, the CL size since PS1 can be made smaller):\n\n```\nBasedOnStyle: Chromium\n```",
+      "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "16538871_40cb7419",
@@ -31,6 +48,29 @@
       "writtenOn": "2024-09-27T15:42:13Z",
       "side": 1,
       "message": "Automatically set CQ+1 by AutoRunner. See go/chromeos-cqw:auto-runner-doc for details. \nReport Bugs/Feedback: go/cros-auto-runner-bug. \n",
+      "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01bd0c52_27b260a3",
+        "filename": "src/object_tracker.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-08T05:54:17Z",
+      "side": 1,
+      "message": "I\u0027m still a bit uneasy about this change. I\u0027ll email internally to get some kind of official guidance.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
       "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
