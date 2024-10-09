@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0b538c9_2e7d78ab",
+        "filename": "BUILD.gn",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "I had initially held off since the driver only uses a no-op delegate at this point and thus doesn\u0027t use libyuv but I agree that we should add those dependencies now. \n\nAdded pkg_config and dependencies for them",
+      "parentUuid": "fa0514da_35f005bb",
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c4309848_50d6dacb",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "I don\u0027t think we should have this file. We should use the header from libdrm. This may require you to add a `pkg_config(\"libdrm\")` to the BUILD.gn.",
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3881d84_d5858767",
+        "filename": "src/base/drm_fourcc.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Removed this file and updated the BUILD.gn to add the dependency and updated `fake_surface` to include the appropriate header.",
+      "parentUuid": "c4309848_50d6dacb",
       "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -52,6 +88,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "02b9be6c_faaccf8b",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Indeed. Added.",
+      "parentUuid": "96739b0e_ce187249",
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ce24358_8d2689ed",
@@ -69,6 +123,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f40e248f_4d9fa837",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ce24358_8d2689ed",
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80c07499_531440c1",
@@ -82,6 +154,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "`!((val1) \u003c (val2))`",
+      "range": {
+        "startLine": 20,
+        "startChar": 8,
+        "endLine": 20,
+        "endChar": 22
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca87706a_018e7346",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80c07499_531440c1",
       "range": {
         "startLine": 20,
         "startChar": 8,
@@ -115,6 +211,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "230c8028_893040b3",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0abfa07c_1dda05e3",
+      "range": {
+        "startLine": 21,
+        "startChar": 39,
+        "endLine": 21,
+        "endChar": 40
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "48169df8_920e41e8",
@@ -128,6 +248,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "`!((val1) \u003e\u003d (val2))`",
+      "range": {
+        "startLine": 29,
+        "startChar": 8,
+        "endLine": 29,
+        "endChar": 23
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93bb6265_29ba5a6c",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "48169df8_920e41e8",
       "range": {
         "startLine": 29,
         "startChar": 8,
@@ -161,6 +305,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d72788c9_8984ee28",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "412831fb_1f228f79",
+      "range": {
+        "startLine": 30,
+        "startChar": 39,
+        "endLine": 30,
+        "endChar": 40
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "45698d73_c407d5c1",
@@ -174,6 +342,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "`!((val1) \u003c\u003d (val2))`",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 23
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eacf63d7_ddf3ccaa",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45698d73_c407d5c1",
       "range": {
         "startLine": 38,
         "startChar": 8,
@@ -207,6 +399,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "603ed545_d81a5dd4",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e72a272_1ef9d004",
+      "range": {
+        "startLine": 39,
+        "startChar": 39,
+        "endLine": 39,
+        "endChar": 40
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "86503e63_81a4e1a1",
@@ -220,6 +436,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "`!((val1) \u003e (val2))`",
+      "range": {
+        "startLine": 47,
+        "startChar": 8,
+        "endLine": 47,
+        "endChar": 22
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d9e9a21_d6147606",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86503e63_81a4e1a1",
       "range": {
         "startLine": 47,
         "startChar": 8,
@@ -253,6 +493,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7c1895c_602e4151",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62009841_f892c375",
+      "range": {
+        "startLine": 48,
+        "startChar": 39,
+        "endLine": 48,
+        "endChar": 40
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "778c4f3d_3e94fe4b",
@@ -266,6 +530,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "`!((val1) \u003d\u003d (val2))`",
+      "range": {
+        "startLine": 56,
+        "startChar": 8,
+        "endLine": 56,
+        "endChar": 23
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6302fbc_95398dd6",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "778c4f3d_3e94fe4b",
       "range": {
         "startLine": 56,
         "startChar": 8,
@@ -299,6 +587,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b080baf_9c2e7c70",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4e45117_488fa63d",
+      "range": {
+        "startLine": 57,
+        "startChar": 39,
+        "endLine": 57,
+        "endChar": 40
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "db6eca85_587051cb",
@@ -312,6 +624,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "`!((val1) !\u003d (val2))`\n\nNote: maybe it\u0027s best to do this instead of `(val1) \u003d\u003d (val2)` because I don\u0027t think it\u0027s guaranteed that the negation of `!\u003d` is `\u003d\u003d`: consider the case in which a class overloads both operators in such a way that this assumption is not met.",
+      "range": {
+        "startLine": 65,
+        "startChar": 8,
+        "endLine": 65,
+        "endChar": 20
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe1f4c83_78acc367",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "I ended up going with the `(val1) \u003d\u003d (val2)` approach recommended.",
+      "parentUuid": "db6eca85_587051cb",
       "range": {
         "startLine": 65,
         "startChar": 8,
@@ -345,6 +681,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59982243_83ee58fb",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62459325_5f1d36b4",
+      "range": {
+        "startLine": 66,
+        "startChar": 39,
+        "endLine": 66,
+        "endChar": 40
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "881e4bc7_ccda748c",
@@ -358,6 +718,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "nit: Is it possible to remove this `\u0026`?",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 5
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8cda9b20_505fd159",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "I get all sorts of errors about items like planes cannot be implicitly captured in a lambda without the `\u0026`.",
+      "parentUuid": "881e4bc7_ccda748c",
       "range": {
         "startLine": 73,
         "startChar": 4,
@@ -391,6 +775,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd292f70_b56a6a56",
+        "filename": "src/base/ptr_util.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Updated accordingly.",
+      "parentUuid": "c3b5670a_b56e3d93",
+      "range": {
+        "startLine": 5,
+        "startChar": 8,
+        "endLine": 5,
+        "endChar": 31
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb0c3aee_2684870c",
@@ -408,6 +816,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b0a01a2_1faf4ae4",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Added.",
+      "parentUuid": "fb0c3aee_2684870c",
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "95304d89_13dd8642",
@@ -421,6 +847,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "nit: [Mark `explicit`](https://google.github.io/styleguide/cppguide.html#Implicit_Conversions).",
+      "range": {
+        "startLine": 9,
+        "startChar": 2,
+        "endLine": 9,
+        "endChar": 19
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef65d0e5_07506b45",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "95304d89_13dd8642",
       "range": {
         "startLine": 9,
         "startChar": 2,
@@ -454,6 +904,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c390bbb_8b23cc7f",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Removed copy ctor. Just added extra `\u0026` and updated to be a move ctor as recommended in other comment.",
+      "parentUuid": "b6dca146_947aa25d",
+      "range": {
+        "startLine": 10,
+        "startChar": 2,
+        "endLine": 10,
+        "endChar": 28
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "36388680_bd5676c6",
@@ -467,6 +941,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "You should also provide a move constructor. See [this](https://google.github.io/styleguide/cppguide.html#Copyable_Movable_Types):\n\n\u003e If you provide a copy or move assignment operator, you must also provide the corresponding constructor.",
+      "range": {
+        "startLine": 11,
+        "startChar": 2,
+        "endLine": 11,
+        "endChar": 40
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a80569df_f2799687",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Updated old copy ctor to a move ctor",
+      "parentUuid": "36388680_bd5676c6",
       "range": {
         "startLine": 11,
         "startChar": 2,
@@ -500,6 +998,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "39a454e0_6f1873f7",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df4a4182_9f4ade2c",
+      "range": {
+        "startLine": 14,
+        "startChar": 6,
+        "endLine": 14,
+        "endChar": 11
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a469fb7c_b696e40d",
@@ -513,6 +1035,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "I don\u0027t think this needs to be a `unique_ptr\u003cint\u003e`. It can just be an `int`. The destructor can do `close(fd);`.",
+      "range": {
+        "startLine": 17,
+        "startChar": 2,
+        "endLine": 17,
+        "endChar": 34
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e79c722_cbc54355",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Updated accordingly and then called close on it in the dtor",
+      "parentUuid": "a469fb7c_b696e40d",
       "range": {
         "startLine": 17,
         "startChar": 2,
@@ -546,6 +1092,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9e9bf7b_7c0d9336",
+        "filename": "src/fake_context.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "08dc3418_b73d5027",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 25
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c4059698_a0cda8bd",
@@ -559,6 +1129,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "nit: Remove.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 75
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2079283d_5d409000",
+        "filename": "src/fake_context.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4059698_a0cda8bd",
       "range": {
         "startLine": 11,
         "startChar": 0,
@@ -592,6 +1186,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cc8591c_86c2d5a1",
+        "filename": "src/fake_context.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Added logic to make sure the function doesn\u0027t return null when it does the string check.",
+      "parentUuid": "7154cdbe_e0cdf63d",
+      "range": {
+        "startLine": 21,
+        "startChar": 27,
+        "endLine": 21,
+        "endChar": 63
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d052491e_edae57f7",
@@ -605,6 +1223,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "nit: Remove; it can be added back later as needed.",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 6
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ed0fdf1_07b1d725",
+        "filename": "src/fake_context.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d052491e_edae57f7",
       "range": {
         "startLine": 30,
         "startChar": 0,
@@ -638,6 +1280,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b933ad82_ba8146c8",
+        "filename": "src/fake_context.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92b90a42_a6318181",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 48,
+        "endChar": 70
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "61a13ced_43b8f567",
@@ -651,6 +1317,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "nit: Remove.",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 45
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "314e390c_18cfe653",
+        "filename": "src/fake_context.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61a13ced_43b8f567",
       "range": {
         "startLine": 56,
         "startChar": 0,
@@ -684,6 +1374,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9aee1101_8cb5fc3b",
+        "filename": "src/fake_drv_video.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd74bdba_89e76453",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 25
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8c801020_e3254510",
@@ -697,6 +1411,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "nit: This should all be one group with no blank lines in between.",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 26
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4ab54e8_96cf5c5f",
+        "filename": "src/fake_image.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c801020_e3254510",
       "range": {
         "startLine": 10,
         "startChar": 0,
@@ -730,6 +1468,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d94a40c_79918e4d",
+        "filename": "src/fake_image.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df705b3f_ec45e4aa",
+      "range": {
+        "startLine": 77,
+        "startChar": 0,
+        "endLine": 78,
+        "endChar": 45
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "754f3d71_a250ca7f",
@@ -743,6 +1505,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "nit: Remove.",
+      "range": {
+        "startLine": 80,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 39
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40c2eee4_8d2d05ab",
+        "filename": "src/fake_image.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "754f3d71_a250ca7f",
       "range": {
         "startLine": 80,
         "startChar": 0,
@@ -770,6 +1556,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f018926_e34d3085",
+        "filename": "src/no_op_context_delegate.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Added missing `#ifndef` pattern.",
+      "parentUuid": "0df52293_30531faf",
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "94e7b634_618e60b3",
@@ -783,6 +1587,30 @@
       "writtenOn": "2024-10-09T04:24:18Z",
       "side": 1,
       "message": "It looks like this wasn\u0027t defined in the .cc.",
+      "range": {
+        "startLine": 19,
+        "startChar": 2,
+        "endLine": 19,
+        "endChar": 38
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e9af4ad_aab3b127",
+        "filename": "src/scoped_bo_mapping_factory.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Oops. Added missing implementation in the .cc file.",
+      "parentUuid": "94e7b634_618e60b3",
       "range": {
         "startLine": 19,
         "startChar": 2,

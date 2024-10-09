@@ -22,6 +22,30 @@
       },
       "revId": "9f3aaabf0cc7285f01fbca412b39045ed602e85d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "658fa192_5445e7fb",
+        "filename": "context_delegate.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-09T18:52:18Z",
+      "side": 1,
+      "message": "Re-added missing/removed #ifndef block",
+      "parentUuid": "a1238a16_09b3e2df",
+      "range": {
+        "startLine": 5,
+        "startChar": 8,
+        "endLine": 5,
+        "endChar": 66
+      },
+      "revId": "9f3aaabf0cc7285f01fbca412b39045ed602e85d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
