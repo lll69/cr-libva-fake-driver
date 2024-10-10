@@ -1,0 +1,382 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9125ffbb_7aeae6e1",
+        "filename": "BUILD.gn",
+        "patchSetId": 11
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: Can this be `configs` instead of `public_configs`?",
+      "range": {
+        "startLine": 31,
+        "startChar": 2,
+        "endLine": 31,
+        "endChar": 16
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "039324c9_d13c407c",
+        "filename": "BUILD.gn",
+        "patchSetId": 11
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: Sort alphabetically.",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 12
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f7ac571_65dc0077",
+        "filename": "BUILD.gn",
+        "patchSetId": 11
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "I think this should go away.",
+      "range": {
+        "startLine": 42,
+        "startChar": 4,
+        "endLine": 42,
+        "endChar": 28
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "232b32c0_a8eba5f8",
+        "filename": "src/base/logging.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: I think there [should](https://google.github.io/styleguide/cppguide.html#Names_and_Order_of_Includes) be a blank line before this.",
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c39c40c_fa92cb08",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "Keep in mind that `std::move()` is not meaningful for `int`. The move constructor and assignment operator of `ScopedFD` should acquire ownership from `other`, i.e., after the move operation, `other.scoped_fd_` should not be valid.",
+      "range": {
+        "startLine": 9,
+        "startChar": 50,
+        "endLine": 9,
+        "endChar": 72
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a3cde39_cb65b90c",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "You should `close()` the `scoped_fd_` if it\u0027s valid.",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 24
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f28b4b46_5f6d824f",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: Not needed.",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 17
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40d89c7f_59630b38",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: Document this class.",
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "511e0fd3_2f33e6e1",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "This should probably be in `namespace base {}` to be consistent with, e.g., src/base/ptr_util.h.",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 2
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c64ec7c_d8d6900d",
+        "filename": "src/context_delegate.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "```suggestion\n#ifndef CONTEXT_DELEGATE_H_\n```",
+      "range": {
+        "startLine": 5,
+        "startChar": 8,
+        "endLine": 5,
+        "endChar": 26
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02a1aef3_ab5c4e17",
+        "filename": "src/context_delegate.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "```suggestion\n#define CONTEXT_DELEGATE_H_\n```",
+      "range": {
+        "startLine": 6,
+        "startChar": 8,
+        "endLine": 6,
+        "endChar": 26
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fe6c4f3_dd97a005",
+        "filename": "src/fake_buffer.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "```suggestion\n  // TODO(b/358445928): try to bring back safe math.\n  return\n      static_cast\u003csize_t\u003e(size_per_element) * static_cast\u003csize_t\u003e(num_elements);\n```",
+      "range": {
+        "startLine": 11,
+        "startChar": 2,
+        "endLine": 13,
+        "endChar": 19
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f66599c9_04f03912",
+        "filename": "src/fake_context.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: There should be a blank line after this.",
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc505e2f_35da3078",
+        "filename": "src/fake_context.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "```suggestion\n  const char* use_no_op_context_delegate_env_var \u003d\n      getenv(\"USE_NO_OP_CONTEXT_DELEGATE\");\n  if (use_no_op_context_delegate_env_var \u0026\u0026\n      strcmp(use_no_op_context_delegate_env_var, \"1\") \u003d\u003d 0) {\n```",
+      "range": {
+        "startLine": 16,
+        "startChar": 2,
+        "endLine": 17,
+        "endChar": 63
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d4f4b9c_a5d17a6a",
+        "filename": "src/fake_drv_video.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: Add\n\n```\n  // TODO(b/358445928): bring back safe math.\n```",
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d59462c0_e828d901",
+        "filename": "src/fake_image.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: There should be a blank line after this.",
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9a12052_84553a31",
+        "filename": "src/fake_image.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: Add\n\n```\n  // TODO(b/358445928): bring back safe math.\n```",
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3cdc2cb1_be1096da",
+        "filename": "src/fake_image.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "nit: `const`.",
+      "range": {
+        "startLine": 54,
+        "startChar": 2,
+        "endLine": 54,
+        "endChar": 14
+      },
+      "revId": "a443b22803ff8efaba1a093410b1e3e2c845c005",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

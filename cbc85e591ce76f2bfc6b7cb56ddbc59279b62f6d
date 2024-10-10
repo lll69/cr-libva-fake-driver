@@ -660,6 +660,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "29e99cdc_9fa7ed19",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-10T05:02:50Z",
+      "side": 1,
+      "message": "I think there was a misunderstanding. I recommend using `!((val1) !\u003d (val2))` because if a class overloads both `\u003d\u003d` and `!\u003d`, I would expect `CHECK_NE` to invoke `!\u003d` rather than `\u003d\u003d`.",
+      "parentUuid": "fe1f4c83_78acc367",
+      "range": {
+        "startLine": 65,
+        "startChar": 8,
+        "endLine": 65,
+        "endChar": 20
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "62459325_5f1d36b4",
         "filename": "src/base/logging.h",
         "patchSetId": 8
