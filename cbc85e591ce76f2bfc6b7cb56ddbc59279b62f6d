@@ -682,6 +682,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "096935c2_b29e5acc",
+        "filename": "src/base/logging.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-10T18:03:59Z",
+      "side": 1,
+      "message": "Ah re-reading it I think I see that I misunderstood and reversed the explanation you had on the first comment. Updated accordingly now, sorry about that.",
+      "parentUuid": "29e99cdc_9fa7ed19",
+      "range": {
+        "startLine": 65,
+        "startChar": 8,
+        "endLine": 65,
+        "endChar": 20
+      },
+      "revId": "cbc85e591ce76f2bfc6b7cb56ddbc59279b62f6d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "62459325_5f1d36b4",
