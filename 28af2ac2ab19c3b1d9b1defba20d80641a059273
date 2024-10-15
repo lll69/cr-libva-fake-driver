@@ -115,6 +115,30 @@
       },
       "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a8def60_00d338ac",
+        "filename": "src/object_tracker.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-15T20:17:30Z",
+      "side": 1,
+      "message": "Yeah, I\u0027ve commented individually on what I think each instance should look like.",
+      "parentUuid": "ef8d58b2_9ba85ec1",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "28af2ac2ab19c3b1d9b1defba20d80641a059273",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
