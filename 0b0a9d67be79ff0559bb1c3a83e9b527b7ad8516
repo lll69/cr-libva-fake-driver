@@ -58,6 +58,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f602385_96f8042d",
+        "filename": "BUILD.gn",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1d6a959_a2710add",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 39
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "11f9d0d8_74957d1a",
@@ -115,6 +139,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3458fd6_0f56d1d3",
+        "filename": "src/base/logging.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6138e921_0d408dee",
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "587bb989_151597d8",
@@ -132,6 +174,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "04b37112_9e003ef8",
+        "filename": "src/base/logging.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "587bb989_151597d8",
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "21014555_56fc6b03",
@@ -145,6 +205,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2015 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6275e1b_58a015db",
+        "filename": "src/base/ptr_util.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21014555_56fc6b03",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -201,6 +285,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f7cdef7_41b0e69b",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfcfb236_568c56ea",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 1
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4488ae6e_2ea79dfc",
@@ -224,6 +332,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "352486b2_981c6a89",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4488ae6e_2ea79dfc",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 1
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3f8b6f7f_46528f09",
@@ -237,6 +369,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "```suggestion\n  if (scoped_fd_ \u003e\u003d 0) {\n    close(scoped_fd_);\n  }\n```",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 22
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "532a5a48_a11e1f30",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f8b6f7f_46528f09",
       "range": {
         "startLine": 24,
         "startChar": 0,
@@ -293,6 +449,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2622cc5_d5781ba2",
+        "filename": "src/base/scoped_fd.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Updated documentation block accordingly.",
+      "parentUuid": "57fce32e_8d335e30",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 57
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "36c1a38a_f182e782",
@@ -306,6 +486,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2023 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e996c20_aa6e88b0",
+        "filename": "src/context_delegate.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36c1a38a_f182e782",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -339,6 +543,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "985929fa_df594136",
+        "filename": "src/fake_buffer.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b1d881b4_eed914c4",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a06d9ec8_c85d2a0e",
@@ -352,6 +580,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2023 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40f65783_3f08eefd",
+        "filename": "src/fake_buffer.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a06d9ec8_c85d2a0e",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -385,6 +637,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c3cbf02_db256396",
+        "filename": "src/fake_config.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed25565a_7dcc3924",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0c0d99bb_cfa88d90",
@@ -398,6 +674,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2022 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a73548e_66d0687e",
+        "filename": "src/fake_config.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c0d99bb_cfa88d90",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -425,6 +725,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2bbc6ab_72b78cb9",
+        "filename": "src/fake_context.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72261650_927a3796",
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bc8614f0_a7ef2425",
@@ -438,6 +756,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2022 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bd398ef_8c75a257",
+        "filename": "src/fake_context.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc8614f0_a7ef2425",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -471,6 +813,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "50b21cea_686a80ec",
+        "filename": "src/fake_driver.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac2843c1_ebfaaf00",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a6b79444_a77229d6",
@@ -484,6 +850,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2022 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c9e39d5_0044b8e4",
+        "filename": "src/fake_driver.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6b79444_a77229d6",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -517,6 +907,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16e2e274_8e836950",
+        "filename": "src/fake_drv_video.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "964699ef_fcf2cbcf",
+      "range": {
+        "startLine": 1,
+        "startChar": 13,
+        "endLine": 1,
+        "endChar": 17
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6daf56b6_5b83a9a3",
@@ -530,6 +944,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2023 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd28304e_7da5398f",
+        "filename": "src/fake_image.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6daf56b6_5b83a9a3",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -563,6 +1001,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b268ffb8_ff5e59aa",
+        "filename": "src/fake_image.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cacab17b_a9737eba",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5c24bbfc_ad517cec",
@@ -576,6 +1038,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2022 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "316e5226_7230cd22",
+        "filename": "src/fake_surface.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c24bbfc_ad517cec",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -609,6 +1095,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6dea3bd0_b355db66",
+        "filename": "src/fake_surface.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d15f5468_3c278da4",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7881ab0c_a36e5918",
@@ -626,6 +1136,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fc61989_67216530",
+        "filename": "src/no_op_context_delegate.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7881ab0c_a36e5918",
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5d73de9_b813c4d3",
@@ -639,6 +1167,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2023 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a75b9311_2cdfb9ca",
+        "filename": "src/no_op_context_delegate.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c5d73de9_b813c4d3",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -672,6 +1224,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "37687141_189d72cd",
+        "filename": "src/object_tracker.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9ac66387_4bf965fb",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6bd80410_1471da08",
@@ -685,6 +1261,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2023 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c2d0f7b_8f44cb5e",
+        "filename": "src/scoped_bo_mapping_factory.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6bd80410_1471da08",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -718,6 +1318,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "62cfbc35_adeacc92",
+        "filename": "src/scoped_bo_mapping_factory.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0555809_0882e6a0",
+      "range": {
+        "startLine": 104,
+        "startChar": 6,
+        "endLine": 104,
+        "endChar": 36
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a07df219_f4adffa1",
@@ -741,6 +1365,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec03a914_07967eef",
+        "filename": "src/scoped_bo_mapping_factory.cc",
+        "patchSetId": 12
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a07df219_f4adffa1",
+      "range": {
+        "startLine": 127,
+        "startChar": 2,
+        "endLine": 127,
+        "endChar": 50
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c1fe47a3_7e874482",
@@ -754,6 +1402,30 @@
       "writtenOn": "2024-10-15T20:17:30Z",
       "side": 1,
       "message": "This should change to:\n\n```\n// Copyright 2023 The Chromium Authors\n// Copyright 2024 The ChromiumOS Authors\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 40
+      },
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72b12663_733f2037",
+        "filename": "src/scoped_bo_mapping_factory.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-16T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1fe47a3_7e874482",
       "range": {
         "startLine": 1,
         "startChar": 0,
