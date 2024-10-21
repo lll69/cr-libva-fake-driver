@@ -99,6 +99,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "46362e2d_8aa0459d",
+        "filename": "BUILD.gn",
+        "patchSetId": 12
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-10-21T18:08:04Z",
+      "side": 1,
+      "message": "Ok, I tried this locally. I don\u0027t really know for sure why it works without explicitly declaring the dependencies on the `pkg_config` targets. I\u0027m assuming that those dependencies are being installed in some standard location such that the compiler can find them without any help from `pkg-config`. That said, my intuition tells me that it\u0027s best to explicitly declare the dependencies as follows in case their installation location changes at some point:\n\n```\n  public_configs \u003d [\n    \":libgbm\",\n    \":libva\",\n  ]\n\n  configs +\u003d [\n    \":libdrm\",\n    \":libyuv\",\n  ]\n```\n\nNote that `:libgbm` and `:libva` go in `public_configs` because the headers from those libraries are being used as part of the public API of this target.",
+      "parentUuid": "11f9d0d8_74957d1a",
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "264a90a8_e9b68540",
