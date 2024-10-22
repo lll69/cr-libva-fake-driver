@@ -119,6 +119,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "0d024f93_59efb5cd",
+        "filename": "BUILD.gn",
+        "patchSetId": 12
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-22T16:05:18Z",
+      "side": 1,
+      "message": "Curious. With that in mind, I updated the BUILD accordingly to specify the configs and public configs.",
+      "parentUuid": "46362e2d_8aa0459d",
+      "revId": "0b0a9d67be79ff0559bb1c3a83e9b527b7ad8516",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "264a90a8_e9b68540",
         "filename": "src/base/logging.h",
         "patchSetId": 12
