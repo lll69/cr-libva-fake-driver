@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f83c547_95063718",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-10-24T17:54:49Z",
+      "side": 1,
+      "message": "Note, this repo is not part of CQ (CQ would run verifiers that catch the schema error in this file), so this change has no impact:\n```\n~/cv-cli$ ./luci-cv match-config ~/chromiumos/infra/config/generated/commit-queue.cfg https://chromium-review.googlesource.com/c/chromiumos/platform/libva-fake-driver/+/5958148\n\nhttps://chromium-review.googlesource.com/c/chromiumos/platform/libva-fake-driver/+/5958148:\n  Location: Host: chromium-review.googlesource.com, Repo: chromiumos/platform/libva-fake-driver, Ref: refs/heads/main\n  Error: the CL did not match any config groups\nthe CL did not match any config groups\n```\n\nWe can add the repo here if we want it in CQ: https://source.corp.google.com/h/chrome-internal/chromeos/superproject/+/main:infra/config/chromeos_repos.star;l\u003d275;drc\u003dda11c2cf28dc8c1031a254d94d2b460ef946c8bd.",
+      "revId": "4158a6661ce5e5f41775a0247fc3966ba62c1523",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
