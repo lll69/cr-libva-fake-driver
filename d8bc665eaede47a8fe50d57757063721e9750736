@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bca42150_89d4d843",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-10-30T20:29:03Z",
+      "side": 0,
+      "message": "This and logic in Ln 22 had to be removed as it was directly causing file descriptors to be invalid and closed prematurely sometimes resulting in decoding only being successful ~30% of the time. \n\nWith the removal of this logic, the fake driver is successfully able to decode the bitstreams all the time.",
+      "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
