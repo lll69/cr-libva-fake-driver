@@ -70,6 +70,24 @@
       "parentUuid": "3b15ba38_88c31fa8",
       "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bfbfd43_aa85c397",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1498402
+      },
+      "writtenOn": "2024-11-05T20:44:11Z",
+      "side": 0,
+      "message": "Maybe try re-adding the close, but also `dup()` the FD\u0027s at https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform/libva-fake-driver/src/scoped_bo_mapping_factory.cc;l\u003d172;drc\u003dd8bc665eaede47a8fe50d57757063721e9750736?",
+      "parentUuid": "eccc817f_2167a7c0",
+      "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
