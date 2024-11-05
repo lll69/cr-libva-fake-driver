@@ -88,6 +88,24 @@
       "parentUuid": "eccc817f_2167a7c0",
       "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2239e894_36ef2406",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1498402
+      },
+      "writtenOn": "2024-11-05T20:59:32Z",
+      "side": 0,
+      "message": "Marking as unresolved. I don\u0027t think the change to src/base/scoped_fd.cc should land.we should try to understand what is going on and resolve the issue in a separate commit.",
+      "parentUuid": "4bfbfd43_aa85c397",
+      "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

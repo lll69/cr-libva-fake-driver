@@ -33,6 +33,23 @@
       "message": "Automatically set CQ+1 by AutoRunner. See go/chromeos-cqw:auto-runner-doc for details. \nReport Bugs/Feedback: go/cros-auto-runner-bug. \n",
       "revId": "30c22cc8d17760f6387f52531ce18d34ba701098",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c60a55d7_45930072",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1498402
+      },
+      "writtenOn": "2024-11-05T20:59:32Z",
+      "side": 1,
+      "message": "Other than the open comment stream on src/base/scoped_fd.cc, this LGTM. I\u0027m marking the CL with CR+2, but please remove the change to src/base/scoped_fd.cc from this CL.",
+      "revId": "30c22cc8d17760f6387f52531ce18d34ba701098",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
