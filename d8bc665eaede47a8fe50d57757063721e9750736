@@ -34,6 +34,24 @@
       "parentUuid": "bca42150_89d4d843",
       "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b15ba38_88c31fa8",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-05T20:06:47Z",
+      "side": 0,
+      "message": "The error was getting an IOCTL `ILL_ILLOPN` error when attempting to access the file descriptor.",
+      "parentUuid": "6bbd36cb_57bdd8a6",
+      "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
