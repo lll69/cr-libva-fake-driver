@@ -52,6 +52,24 @@
       "parentUuid": "6bbd36cb_57bdd8a6",
       "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eccc817f_2167a7c0",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-05T20:17:48Z",
+      "side": 0,
+      "message": "`CHECK(HANDLE_EINTR(ioctl(plane.prime_fd.get(), DMA_BUF_IOCTL_SYNC, \u0026sync_start)) \u003d\u003d 0) failedReceived signal 4 ILL_ILLOPN`\n\nI should note that this is odd as it looks like a fd leak issue but I would have expected to see this behavior without the close logic as opposed to with",
+      "parentUuid": "3b15ba38_88c31fa8",
+      "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
