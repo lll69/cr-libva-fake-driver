@@ -124,6 +124,24 @@
       "parentUuid": "2239e894_36ef2406",
       "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a27dcc7c_ae26e6b5",
+        "filename": "src/base/scoped_fd.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1498402
+      },
+      "writtenOn": "2024-11-06T19:00:40Z",
+      "side": 0,
+      "message": "👍 Good catch.",
+      "parentUuid": "3c027db4_5790f5db",
+      "revId": "d8bc665eaede47a8fe50d57757063721e9750736",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
