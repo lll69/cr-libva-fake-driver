@@ -14,6 +14,7 @@ ScopedFD::ScopedFD(ScopedFD&& other) {
   if (scoped_fd_ >= 0) {
     close(scoped_fd_);
   }
+
   scoped_fd_ = other.scoped_fd_;
   other.scoped_fd_ = -1;
 }
