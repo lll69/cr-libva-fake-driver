@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd9b5e39_f3c7d11c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-06T18:59:02Z",
+      "side": 1,
+      "message": "Fixed File Desc leak issue. PTAL. Thanks 😊",
+      "revId": "8bb918cbc7739167bd44b0c937d2bb363e43d4a6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
