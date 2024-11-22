@@ -41,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ecc7b49_7d41d89f",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b134a7c_1b5fc62c",
+      "range": {
+        "startLine": 71,
+        "startChar": 34,
+        "endLine": 71,
+        "endChar": 38
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c7733b0_c84f290d",
@@ -54,6 +78,30 @@
       "writtenOn": "2024-11-21T21:55:42Z",
       "side": 1,
       "message": "This should probably be 2013 since the earliest file you take code from is [//base/bits.h](https://source.chromium.org/chromium/chromium/src/+/main:base/bits.h;drc\u003dd965ba0faffffaa1a3fccf2f92e983ee7b79db4a).",
+      "range": {
+        "startLine": 1,
+        "startChar": 13,
+        "endLine": 1,
+        "endChar": 17
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb85ceeb_da8ff6b2",
+        "filename": "src/base/byte_conversions.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c7733b0_c84f290d",
       "range": {
         "startLine": 1,
         "startChar": 13,
@@ -81,6 +129,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "43459442_ef905b0f",
+        "filename": "src/base/byte_conversions.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae1a6032_3160b74f",
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7b0929c0_d73c41fe",
@@ -98,6 +164,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "53509d14_0fc379fa",
+        "filename": "src/base/lru_cache.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b0929c0_d73c41fe",
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d592caf0_b494f5e6",
@@ -111,6 +195,30 @@
       "writtenOn": "2024-11-21T21:55:42Z",
       "side": 1,
       "message": "```suggestion\n    data_.resize(data_.size() + kGrowBytes);\n```",
+      "range": {
+        "startLine": 200,
+        "startChar": 4,
+        "endLine": 202,
+        "endChar": 5
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c03d902_492f130b",
+        "filename": "src/h264_decoder_delegate.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d592caf0_b494f5e6",
       "range": {
         "startLine": 200,
         "startChar": 4,
@@ -144,6 +252,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed978f08_96e50ef0",
+        "filename": "src/h264_decoder_delegate.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Ah, I had interpreted it similarly with the difference being that I thought it was inserting elements at that location in the buffer as opposed to overwriting them. \n\nUpdate accordingly.",
+      "parentUuid": "d51ca89e_16beb6cb",
+      "range": {
+        "startLine": 279,
+        "startChar": 6,
+        "endLine": 281,
+        "endChar": 7
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "85c82af2_0e9583d8",
@@ -157,6 +289,30 @@
       "writtenOn": "2024-11-21T21:55:42Z",
       "side": 1,
       "message": "```suggestion\n  // Buffer for stream data. Only the bytes before `pos_` can be assumed to have\n  // been initialized.\n```",
+      "range": {
+        "startLine": 310,
+        "startChar": 29,
+        "endLine": 310,
+        "endChar": 79
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fae2099_51993784",
+        "filename": "src/h264_decoder_delegate.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85c82af2_0e9583d8",
       "range": {
         "startLine": 310,
         "startChar": 29,
@@ -190,6 +346,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "15ec83cd_63312079",
+        "filename": "src/h264_decoder_delegate.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0b36d67_2f45eb48",
+      "range": {
+        "startLine": 348,
+        "startChar": 6,
+        "endLine": 348,
+        "endChar": 12
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d00c653d_1e6b1b3d",
@@ -203,6 +383,24 @@
       "writtenOn": "2024-11-21T21:55:42Z",
       "side": 1,
       "message": "```suggestion\n    // pic_order_cnt_type \u003d\u003d 1.\n    CHECK(false);\n```",
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a1c6035_0e8e6c1e",
+        "filename": "src/h264_decoder_delegate.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d00c653d_1e6b1b3d",
       "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -230,6 +428,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "daf43e9b_ffcf4593",
+        "filename": "src/h264_decoder_delegate.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 584,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae3bf140_e961f03f",
+      "range": {
+        "startLine": 584,
+        "startChar": 0,
+        "endLine": 584,
+        "endChar": 47
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9758b2d3_51a8b893",
@@ -243,6 +465,30 @@
       "writtenOn": "2024-11-21T21:55:42Z",
       "side": 1,
       "message": "```suggestion\n// Class used for h264 software decoding.\n```",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 45
+      },
+      "revId": "d976ab73c78add8ea18804e35da0cecbbd117a09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad662557_c46e3f60",
+        "filename": "src/h264_decoder_delegate.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-11-22T18:52:10Z",
+      "side": 1,
+      "message": "Oops, fixed.",
+      "parentUuid": "9758b2d3_51a8b893",
       "range": {
         "startLine": 17,
         "startChar": 0,
