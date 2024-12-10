@@ -3,6 +3,10 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
+shared_library("fake_gbm") {
+  sources = [ "fake_gbm.cc" ]
+}
+
 group("all") {
   deps = [ ":fake_drv_video" ]
 }
@@ -89,6 +93,10 @@ source_set("fake_libva_driver_internals") {
     ":libyuv",
     ":libvpx",
     ":openh264",
+  ]
+
+  deps = [
+    ":fake_gbm",
   ]
 
 }
