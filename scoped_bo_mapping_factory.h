@@ -6,7 +6,7 @@
 #ifndef SCOPED_BO_MAPPING_FACTORY_H_
 #define SCOPED_BO_MAPPING_FACTORY_H_
 
-#include <gbm.h>
+#include "gbm.h"
 
 #include <memory>
 #include <mutex>
