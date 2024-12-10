@@ -16,6 +16,75 @@
       "message": "PTAL. Thanks 😊",
       "revId": "8afca6135d6b9785781f9028ec26274871c10072",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da6bd855_12246339",
+        "filename": "BUILD.gn",
+        "patchSetId": 5
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1526622
+      },
+      "writtenOn": "2024-12-10T19:15:03Z",
+      "side": 1,
+      "message": "I think these should be minigbm",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 1
+      },
+      "revId": "8afca6135d6b9785781f9028ec26274871c10072",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08cd9b35_471551cd",
+        "filename": "BUILD.gn",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1526622
+      },
+      "writtenOn": "2024-12-10T19:15:03Z",
+      "side": 1,
+      "message": "Likewise, I think this should be minigbm",
+      "range": {
+        "startLine": 86,
+        "startChar": 6,
+        "endLine": 86,
+        "endChar": 12
+      },
+      "revId": "8afca6135d6b9785781f9028ec26274871c10072",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9448ede_325e6f77",
+        "filename": "DEPS",
+        "patchSetId": 5
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1526622
+      },
+      "writtenOn": "2024-12-10T19:15:03Z",
+      "side": 1,
+      "message": "Are you sure we need this?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 1
+      },
+      "revId": "8afca6135d6b9785781f9028ec26274871c10072",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
