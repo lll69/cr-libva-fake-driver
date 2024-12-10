@@ -41,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b1de7e5_88ad314e",
+        "filename": "BUILD.gn",
+        "patchSetId": 5
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-12-10T21:08:24Z",
+      "side": 1,
+      "message": "From offline chat, there exists no minigbm package here. We can/should dep on libgbm and have the e-build use minigbm",
+      "parentUuid": "da6bd855_12246339",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 1
+      },
+      "revId": "8afca6135d6b9785781f9028ec26274871c10072",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "08cd9b35_471551cd",
@@ -64,6 +88,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8f550f2_c1621d52",
+        "filename": "BUILD.gn",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-12-10T21:08:24Z",
+      "side": 1,
+      "message": "From offline chat, there exists no minigbm package here. We can/should dep on libgbm and have the e-build use minigbm",
+      "parentUuid": "08cd9b35_471551cd",
+      "range": {
+        "startLine": 86,
+        "startChar": 6,
+        "endLine": 86,
+        "endChar": 12
+      },
+      "revId": "8afca6135d6b9785781f9028ec26274871c10072",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c9448ede_325e6f77",
@@ -77,6 +125,30 @@
       "writtenOn": "2024-12-10T19:15:03Z",
       "side": 1,
       "message": "Are you sure we need this?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 1
+      },
+      "revId": "8afca6135d6b9785781f9028ec26274871c10072",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b6a91a9_c12f6d24",
+        "filename": "DEPS",
+        "patchSetId": 5
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-12-10T21:08:24Z",
+      "side": 1,
+      "message": "Tested and we don\u0027t. Removed.",
+      "parentUuid": "c9448ede_325e6f77",
       "range": {
         "startLine": 1,
         "startChar": 0,
