@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f218f82b_0df2c066",
+        "filename": "BUILD.gn",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-12-11T21:33:23Z",
+      "side": 1,
+      "message": "Added `libgbm` config as recommended.",
+      "parentUuid": "f11148f5_dbd83705",
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1a5d663a_826cb5c6",
@@ -41,6 +59,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2346eb59_de388ab6",
+        "filename": "BUILD.gn",
+        "patchSetId": 6
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-12-11T21:33:23Z",
+      "side": 1,
+      "message": "I believe that the intended usage is to use the `LD_PRELOAD` trick and is the method i\u0027m using to test. \n\nAs such, I removed the `deps` in the `fake_libva_driver_internals` and instead added it as a dep to the `group(\"all\")` segment as recommended.",
+      "parentUuid": "1a5d663a_826cb5c6",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 3
+      },
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8d50633d_05874bcb",
@@ -54,6 +96,24 @@
       "writtenOn": "2024-12-11T20:56:09Z",
       "side": 1,
       "message": "nit: Remove extra blank line.",
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6003079_b62e5f4b",
+        "filename": "BUILD.gn",
+        "patchSetId": 6
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-12-11T21:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d50633d_05874bcb",
       "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
