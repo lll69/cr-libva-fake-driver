@@ -6,11 +6,10 @@
 #ifndef SCOPED_BO_MAPPING_FACTORY_H_
 #define SCOPED_BO_MAPPING_FACTORY_H_
 
-#include <gbm.h>
-
 #include <memory>
 #include <mutex>
 
+#include "gbm.h"
 #include "base/logging.h"
 #include "base/scoped_fd.h"
 
