@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f11148f5_dbd83705",
+        "filename": "BUILD.gn",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-12-11T20:56:09Z",
+      "side": 1,
+      "message": "Since this target depends on minigbm\u0027s header, it would make sense to add:\n\n```\n  configs +\u003d [ \":libgbm\" ]\n```",
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a5d663a_826cb5c6",
+        "filename": "BUILD.gn",
+        "patchSetId": 6
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-12-11T20:56:09Z",
+      "side": 1,
+      "message": "I don\u0027t know all the details, but it at least seems strange to have both (a) a `public_config` entry for `:libgbm` and (b) a `deps` entry for `fake_gbm`. My understanding is that (a) would link against minigbm\u0027s `libgbm.so` and (b) would link against `libfake_gbm.so`. Will both shared objects be loaded at runtime? If so, since both shared objects have the same symbols, how would the loader decide at runtime which ones to use?\n\nI\u0027m actually not sure if we got this right in Chromium\u0027s version of the code now that I think about it. If the intended usage is to use the `LD_PRELOAD` trick, then perhaps it\u0027s better not to depend on `:fake_gbm` here, and instead add it to the `deps` on line 11. That way the fake driver .so is always linked against minigbm and will use it by default at runtime without the ambiguity described above. Then with the `LD_PRELOAD` trick, you can use `libfake_gbm.so` when needed.",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 3
+      },
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d50633d_05874bcb",
+        "filename": "BUILD.gn",
+        "patchSetId": 6
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-12-11T20:56:09Z",
+      "side": 1,
+      "message": "nit: Remove extra blank line.",
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17958920_fe3c343b",
+        "filename": "gbm.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1273510
+      },
+      "writtenOn": "2024-12-11T20:56:09Z",
+      "side": 1,
+      "message": "Is this file needed? Shouldn\u0027t we be using minigbm\u0027s `gbm.h` directly?",
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
