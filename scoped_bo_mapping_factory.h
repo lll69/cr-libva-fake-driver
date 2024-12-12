@@ -7,7 +7,6 @@
 #define SCOPED_BO_MAPPING_FACTORY_H_
 
 #include <gbm.h>
-
 #include <memory>
 #include <mutex>
 
