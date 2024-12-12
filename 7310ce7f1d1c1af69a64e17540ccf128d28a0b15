@@ -151,6 +151,24 @@
       "parentUuid": "17958920_fe3c343b",
       "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "375be227_75be3c1c",
+        "filename": "gbm.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550623
+      },
+      "writtenOn": "2024-12-12T17:20:18Z",
+      "side": 1,
+      "message": "I see. Okay I had initially had concerns that it was using the system\u0027s gbm as opposed to the minigbm we wanted to use hence some of the mismatches. I also was unaware that the version in `third_party/minigbm/src/gbm.h` was outdated.\n\nI updated `fake_gbm.cc` to be consistent with the function definitions in `platform/minigbm` instead (which was a very minor change). Additionally I switched the scoped mapping factory to use `#include \u003cgbm\u003e` instead and removed the `gbm.h` copy from the CL altogether.",
+      "parentUuid": "15f7961d_8142a6bf",
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
