@@ -133,6 +133,24 @@
       "message": "Is this file needed? Shouldn\u0027t we be using minigbm\u0027s `gbm.h` directly?",
       "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15f7961d_8142a6bf",
+        "filename": "gbm.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1282737
+      },
+      "writtenOn": "2024-12-12T16:54:25Z",
+      "side": 1,
+      "message": "Ok, I looked into this some more. Here\u0027s what happened:\n\nThe `fake_gbm.cc` in Chromium was written assuming the `gbm.h` in Chromium\u0027s `//third_party/minigbm`. Unfortunately, that copy of minigbm is a bit old and hasn\u0027t been updated with changes that have landed this year, including most relevantly, https://chromium-review.googlesource.com/c/chromiumos/platform/minigbm/+/5352370 which changed the type of some function arguments. That\u0027s why the `fake_gbm.cc` from Chromium is not compatible with the `gbm.h` from ChromiumOS\u0027 minigbm.\n\nI think that also means that including the outdated `third_party/minigbm/src/gbm.h` in Chromium\u0027s version of the fake driver is incorrect: the goal was to have ABI compatibility with minigbm, but the version of minigbm that gets used by default in Chrome-for-ChromeOS is not the one in Chromium\u0027s `//third_party/minigbm`; it\u0027s the one in ChromiumOS\u0027 `platform/minigbm` [1]. Therefore, the fake driver in Chromium is not really ABI compatible with ChromiumOS\u0027 `platform/minigbm` at this moment.\n\nSince ChromiumOS\u0027 `platform/minigbm` is the source of truth for minigbm, I\u0027d say it would make more sense to change the affected functions in `fake_gbm.cc` to match `platform/minigbm/gbm.h` and use that directly instead of carrying an outdated version of the header in the fake driver repository.\n\n[1] To see why, notice that Chromium\u0027s `//third_party/minigbm/BUILD.gn` declares a `use_system_minigbm` GN arg. This controls whether anything that depends on the `//third_party/minigbm:minigbm` target will be built against (a) `//third_party/minigbm/src` or (b) whatever the system advertises as the `gbm` pkg-config package. As far as I can tell, building Chrome-for-ChromeOS always takes path (b) because of [this](https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/third_party/chromiumos-overlay/chromeos-base/chromeos-chrome/chromeos-chrome-9999.ebuild;l\u003d367;drc\u003db3c1313e7707a447584ef3405600c651dba8a3f5). It just so happens that ChromeOS exposes `platform/minigbm` (as opposed to Mesa GBM) as the `gbm` pkg-config package.",
+      "parentUuid": "17958920_fe3c343b",
+      "revId": "7310ce7f1d1c1af69a64e17540ccf128d28a0b15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
