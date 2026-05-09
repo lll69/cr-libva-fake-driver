@@ -10,6 +10,7 @@ shared_library("fake_gbm") {
 
 group("all") {
   deps = [
+    ":libva_fake_driver_audit",
     ":fake_drv_video",
     ":fake_gbm",
   ]
@@ -97,5 +98,26 @@ source_set("fake_libva_driver_internals") {
     ":libyuv",
     ":libvpx",
     ":openh264",
+  ]
+}
+audit_grounding("libva_fake_driver_audit") {
+  daemon_name = "libva-fake-driver"
+  sources = [
+    "av1_decoder_delegate.cc",
+    "fake_buffer.cc",
+    "fake_config.cc",
+    "fake_context.cc",
+    "fake_driver.cc",
+    "fake_drv_video.cc",
+    "fake_gbm.cc",
+    "fake_image.cc",
+    "fake_surface.cc",
+    "h264_decoder_delegate.cc",
+    "no_op_context_delegate.cc",
+    "scoped_bo_mapping_factory.cc",
+    "vpx_decoder_delegate.cc",
+  ]
+  dbus_conf = ""
+  dbus_xmls = [
   ]
 }
